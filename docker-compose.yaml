@@ -1,0 +1,15 @@
+services:
+    mysql:
+        image: mysql:8.4.3
+        container_name: mysqlSpring
+        restart: no
+        ports:
+            - "3308:3306"
+        environment:
+            MYSQL_ROOT_PASSWORD: root
+        volumes:
+            - mysql_data:/var/lib/mysql
+            - ./MovieDB_Spring.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+    mysql_data:
