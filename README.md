@@ -285,4 +285,4 @@ Building this project taught me several key concepts:
 
 Built as part of the **AD (Accés a Dades)** module — **DAM (Desenvolupament d'Aplicacions Multiplataforma)**.
 
-*Add your name and academic year here.*
+Sofía Gracia, 2025.
